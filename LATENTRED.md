@@ -1,0 +1,36 @@
+# Overview
+
+LATENTRED is a 1U Ethernet switch.
+
+Ports:
+* 24x 10/100/1000 base-T, using TI DP83867 SGMII PHY
+* 4x 10Gbase-R SFP+
+* 1x 10/100/1000 base-T dedicated management port (management not possible from normal fabric interfaces)
+* RS-232 UART console using Cisco-style RJ45 connector
+
+Block-level overview:
+* Power supply (TBD).
+  * COTS module of some sort
+  * 120V mains to 12V DC 5A (expected actual power usage is under 50W worst case)
+  * TODO: 48V DC input option
+* Main board (Multech 6-8 layer)
+  * FPGA: Xilinx Kintex-7, -2 speed grade, FBG484 package. Gate capacity TBD.
+  * Management SoC: Octavo OSD3358-512M-BSM
+  * SFP+ interfaces
+  * Management PHY / console connector
+* Backplane (OSHPark 4-layer)
+  * Connect to main board and line cards via Samtec Q-strip (QTH-040-xx-DP)
+  * Possibly use DS25BR440TSQX (LVDS buffer) or DS110DF410SQ (LVDS retimer) if we have issues with SI
+  * First spin will be entirely passive
+* Line card (OSHPark 4-layer)
+  * 3 cards, 8 PHYs each
+  * Backplane connection
+    * 8x SGMII
+    * 12V power (4 lanes each power/ground)
+    * Lots of signal grounds
+    * MDIO
+    * I2C
+    * Hardware reset (broadcast to all PHYs)
+    * Power-good output?
+
+# 
