@@ -26,7 +26,7 @@ Block-level overview:
   * 3 cards, 8 PHYs each
   * Backplane connection
     * 8x SGMII
-    * 12V power (4 lanes each power/ground)
+    * 5V power (4 pins each power/ground)
     * Lots of signal grounds
     * MDIO
     * I2C
