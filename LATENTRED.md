@@ -1,6 +1,6 @@
 # Overview
 
-LATENTRED is a 1U Ethernet switch.
+LATENTRED is a 1U layer-2 Ethernet switch.
 
 Ports:
 * 24x 10/100/1000 base-T, using TI DP83867 SGMII PHY
@@ -33,4 +33,7 @@ Block-level overview:
     * Hardware reset (broadcast to all PHYs)
     * Power-good output?
 
-# 
+# Protocols / features
+
+* 802.1q
+* 802.3ad?
