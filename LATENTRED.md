@@ -22,7 +22,7 @@ Block-level overview:
   * Connect to main board and line cards via Samtec Q-strip (QTH-040-xx-DP)
   * Possibly use DS25BR440TSQX (LVDS buffer) or DS110DF410SQ (LVDS retimer) if we have issues with SI
   * First spin will be entirely passive
-* Line card (OSHPark 4-layer)
+* 8x 1000base-T line card (OSHPark 4-layer)
   * 3 cards, 8 PHYs each
   * Backplane connection
     * 8x SGMII
@@ -32,6 +32,8 @@ Block-level overview:
     * I2C
     * Hardware reset (broadcast to all PHYs)
     * Power-good output?
+* Tentative: 8x 1000base-X line card (OSHPark 4-layer)
+  * 8 SFP ports per card, using DS110DF410SQ to clean up signal from FPGA IO pins
 
 # Protocols / features
 
