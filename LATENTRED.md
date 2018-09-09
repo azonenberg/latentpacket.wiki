@@ -15,7 +15,7 @@ Block-level overview:
   * TODO: 48V DC input option
 * Main board (Multech 6-8 layer)
   * FPGA: Xilinx Kintex-7, -2 speed grade, FBG484 package. Gate capacity TBD.
-  * Management SoC: Octavo OSD3358-512M-BSM
+  * Management / IO expander card: INTEGRALSTICK (FIXME link here)
   * SFP+ interfaces
   * Management PHY / console connector
 * Backplane (OSHPark 4-layer)
